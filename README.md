@@ -1,0 +1,2 @@
+Computer Vision | Mathematical Morphology | OS Automation
+This repository contains a Python-based Computer Vision system that allows users to control computer inputs (like the Spacebar) through physical hand gestures. Unlike standard implementations, this project utilizes Classical Image Processing techniques—including HSV color segmentation, contour analysis, and the Cosine Rule—to detect gestures without heavy pre-trained models.
